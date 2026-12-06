@@ -6,7 +6,7 @@
 - 🤔 I’m interested in Research, AI and ML, Business Intelligence, Financial Analysis, Blockchain...
 - 💬 Ask me about Data
 - 😄 Pronouns: She/Her/Hers
-- ⚡ Fun fact: I can drive 2/4 wheeler but I don't possess driver licence.
+- ⚡ Fun fact: I can drive 2/4 wheeler but I don't possess driver licence. [on my way to get DL]
 
 * [LinkedIn](https://www.linkedin.com/in/prasansha-satpathy-b6b753195/) - [Twitter](https://twitter.com/cosmo_sat) - [Medium](https://medium.com/@prasansha.satpathy)
 
